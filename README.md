@@ -9,7 +9,7 @@ Tracing stolen funds from public crypto hacks, step by step, using free on-chain
 - Loss: about $19.4M (DeFiLlama)
 - Attack type: oracle price manipulation
 - Attacker address: `0x841dDf093f5188989fA1524e7B893de64B421f47`
-- Source: [rekt.news](링크 붙여 넣기)
+- Source: [SlowMist analysis] https://slowmist.medium.com/analysis-of-the-uwu-lend-hack-9502b2c06dbe
 
 ## Tools
 
