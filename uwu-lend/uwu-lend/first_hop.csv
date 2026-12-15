@@ -1,0 +1,12 @@
+no,time_utc,type,from,to,amount,tx_hash,note
+0,2024-06-07 14:45 ~ 06-08 05:32,in,Tornado Cash 1 ETH pool (0x47ce...2936),attacker,4.9427 ETH (5 withdrawals),0x939b91bb... 외 4건,공격 수수료 자금 (Tornado 합계 약 5.93 ETH)
+0b,2024-06-07 14:42:35,in,0x632e6b5eec0e52f54bdd62814d8e242bc3291ee7,attacker,0.9856 ETH,0x1bd71e634dcb794c25f2d49eee13b833a9f51156f19f0f0a5976a4d0eb50a557,Tornado Cash -> 중간 지갑 0x632e6b 경유 (12/15 확인)
+1,2024-06-10 12:05:59,attack profit,0xf19d66e8...17ad,attacker,1946.8904 ETH,0x242a0fb4fde9de0dc2fd42e8db743cbc197ffa2bf6a036ba0bba303df296408b,6/10 공격. 플래시론 Aave V2 40000 ETH
+2,2024-06-10 12:06:35,attack profit,0xf19d66e8...17ad,attacker,1831.7227 ETH + crvUSD 840627.85,0xb3f067618ce54bc26a960b660cfc28f9ea0315e2e9a1a855ede1508eb4017376,6/10 공격. 플래시론 Aave V2 40000 ETH. 공격 컨트랙트 코드에 6/8 컨트랙트 주소 포함 (Input Data)
+3,2024-06-10 12:12:35,attack profit,0xf19d66e8...17ad,attacker,1128.8301 ETH + bLUSD 498960.11,0xca1bbf3b320662c89232006f1ec6624b56242850f07e0f1dadbe4f69ba0d6ac3,6/10 공격. 플래시론 Aave V2 (Etherscan 요약 0 ETH -> 토큰 이동 목록으로 금액 확인 필요)
+4,2024-06-10 12:21 ~ 12:39,swap,attacker,Curve / Uniswap,crvUSD + bLUSD -> 390.0300 ETH (10건),0xf5450a2c... ~ 0x00148332...,훔친 스테이블코인 전부 ETH로
+5,2024-06-10 12:10:35 ~ 12:50:11,out,attacker,0x48d7c1dd4214b41eda3301bca434348f8d1c5eb6,1292.9869 ETH (4건: 10+10+300+972.99),0xbba4d913... 0xabd4064a... 0xd6a09f63... 0x64a07b42...,SlowMist 숫자와 일치
+6,2024-06-10 12:41:11 ~ 12:48:11,out,attacker,0x050c7e9c62bf991841827f37745ddadb563feb70,4000 ETH (5건: 100+1000+1000+1000+900),0xc2fc765e... 0xd71d082b... 0x69a8e846... 0x30e139f7... 0x19581ff2...,가장 큰 이동
+7,2024-06-13 07:44:11,in,0x48d7c1dd...5eb6,attacker,5 ETH,0x7db946bb9e17fa1d4217ab91e12bf72a1227c6e4fd7f8961891584bdeddc717b,2차 공격 수수료로 되돌려 받음
+8,2024-06-13 07:46:23,attack profit,0x0935c185...6f8c,attacker,1063.8600 ETH,0x9235e0662e230bdfa94f56f4932fd09a95fea17e4b9b44a4f40a59449e216110,6/13 2차 공격
+9,2024-06-13 14:09:59 ~ 14:12:35,out,attacker,0x77fbae63ddaefc367616cd4d51b682bf4cd0441b / 0x48d7c1dd...5eb6,802 ETH (200+602) / 264.9027 ETH,0xbe8d1be7... 0x87428180... / 0x452104f6...,2차 이익 분산
