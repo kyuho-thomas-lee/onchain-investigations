@@ -28,3 +28,5 @@ Tracing stolen funds from public crypto hacks, step by step, using free on-chain
 | 2026-12-10 | Picked 5 candidate cases (2024–2025, EVM, $1M–$50M, post-mortem available) |
 | 2026-12-13 | Chose UwU Lend as Case 1 |
 | 2026-12-14 | Set up this README |
+| 2026-12-15 | Found the three 6/10 attack transactions and traced the attacker's first-hop outflows (`uwu-lend/first_hop.csv`). Balance check script matches the Etherscan balance |
+| 2026-12-16 | Traced hops 2-3 from the three receiving wallets (`uwu-lend/trace_hop2_hop3.csv`, 99 transfers). 6,353 of 6,359.89 ETH ended in Tornado Cash Router (0xd90e2f925da726b50c4ed8d0fb90ad053324f31b), part of it after waiting 2-4 months in new wallets. Computed balances match Etherscan for all 5 wallets |
